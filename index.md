@@ -140,9 +140,11 @@ Topics: Deformation map and gradient; change of material lines, volumes and area
 
 ### Thanksgivings break (Nov 24-28) 
 
-### Lecture 25 (Dec 1): Static problems
+### Lecture 25 (Dec 1): Creeping flow
+* Notes: [Kinetic energy](fall2025/Newtonian_Fluids_3_2025.pdf), [Stokes equation](fall2025/Stokes_Equation2024.pdf), 
   
-### Lecture 26 (Dec 3): Elastic waves
+### Lecture 26 (Dec 3): Power-law creep
+* Notes: [Power-law creep](fall2025/Power_law_creep.pdf)
 
 ### Final Exam (Dec 14): 8:00-10:00 Comprehensive in EPS 1.126
 
